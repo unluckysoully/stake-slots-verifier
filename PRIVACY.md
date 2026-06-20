@@ -44,7 +44,7 @@ Reset button, or uninstalling the extension).
 - **Content script on Stake domains** — show the in-page verification panel.
 
 ## Contact
-Questions about this policy: **thevibecoders@proton.me**
+Questions about this policy: **maildizer@gmail.com**
 
 ## Disclaimer
 This is an unofficial, independent tool. It is **not affiliated with, endorsed by,
